@@ -4,7 +4,7 @@
 
 [![PDF](https://img.shields.io/badge/Notebook-25%20pages-1F6FEB)](Hugging-Face-Interview-Notebook.pdf) [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Transformers-FFD21E)](https://huggingface.co/docs)
 
-**[Open the illustrated 25-page PDF](Hugging-Face-Interview-Notebook.pdf)** · [Download PDF](https://raw.githubusercontent.com/Nob1taaaa/hugging-face-llm-interview-notes/main/Hugging-Face-Interview-Notebook.pdf)
+**[Open the illustrated 25-page PDF](Hugging-Face-Interview-Notebook.pdf)** · [Download PDF](https://raw.githubusercontent.com/tashudev/hugging-face-llm-interview-notes/main/Hugging-Face-Interview-Notebook.pdf)
 
 Handwritten-style interview notes with visual explanations, memory cues, examples, reference code, and worked evaluation metrics.
 
@@ -36,6 +36,6 @@ flowchart LR
 - [TRL](https://huggingface.co/docs/trl)
 - [Accelerate](https://huggingface.co/docs/accelerate)
 
-The sentiment inference core was verified in Colab; the remaining reference recipes may require appropriate packages, models and hardware. For choosing and building projects, see the [AI Engineering Toolkit](https://github.com/Nob1taaaa/ai-engineering-toolkit).
+The sentiment inference core was verified in Colab; the remaining reference recipes may require appropriate packages, models and hardware. For choosing and building projects, see the [AI Engineering Toolkit](https://github.com/tashudev/ai-engineering-toolkit).
 
 Feedback and focused corrections are welcome. Original personal study notes by Harshit Shah.
